@@ -1,0 +1,8 @@
+
+{
+  "name": "ATIF.UZ - Intercity Transport Booking",
+  "description": "A premium intercity bus and microbus booking platform for Uzbekistan, featuring 3D visuals and a seamless user experience.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
